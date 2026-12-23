@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext><docinfo/><article xml:id="a"><title>Test</title>
+<exercise>
+  <statement><p>Solve <m>2x = 6</m>.</p></statement>
+  <answer>The answer is <m>x = 3</m>, by halving.</answer>
+</exercise>
+</article></pretext>

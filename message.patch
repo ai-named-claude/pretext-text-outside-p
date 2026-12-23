@@ -1,0 +1,22 @@
+--- a/xsl/pretext-common.xsl
++++ b/xsl/pretext-common.xsl
+@@ -10884,6 +10884,19 @@
+     <xsl:apply-templates select="." mode="text-element-warning" />
+     <xsl:apply-templates select="." mode="subdivision-structure-warning" />
+     <xsl:apply-templates select="." mode="table-paragraph-cells-warning" />
++    <xsl:apply-templates select="." mode="unstructured-text-warning" />
++</xsl:template>
++
++<!-- Text placed directly in these elements, and not in a "p", is    -->
++<!-- absent from (some) output, since conversions only process the   -->
++<!-- children that are elements.  The schema precludes this, but an  -->
++<!-- author who has not validated would not learn that words vanish. -->
++<!-- WeBWorK problems are excluded, they have their own rules.       -->
++<xsl:template match="mathbook|pretext" mode="unstructured-text-warning">
++    <xsl:for-each select=".//*[self::statement or self::hint or self::answer or self::solution or self::introduction or self::conclusion or self::exercise or self::task or self::proof or self::argument or self::justification or self::reasoning or self::explanation or self::remark or self::convention or self::note or self::observation or self::warning or self::insight or self::example or self::question or self::problem or self::activity or self::exploration or self::investigation or self::project or self::assemblage or self::aside or self::biographical or self::historical or self::blockquote or self::paragraphs][not(ancestor::webwork)][text()[normalize-space(translate(., '.,;:!?', ''))]]">
++        <xsl:message>PTX:ERROR:   Unstructured content within a "<xsl:value-of select="local-name(.)"/>" may be missing from output, place it inside a "p" ("<xsl:value-of select="substring(normalize-space(text()[normalize-space(translate(., '.,;:!?', ''))][1]), 1, 60)" />")</xsl:message>
++        <xsl:apply-templates select="." mode="location-report" />
++    </xsl:for-each>
+ </xsl:template>
+ 
+ <!-- Literate Programming support is half-baked, 2017-07-21 -->

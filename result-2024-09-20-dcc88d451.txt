@@ -1,0 +1,32 @@
+                       HTML            LaTeX           XSL-FO         
+                       bare   p        bare   p        bare   p       
+statement              yes    yes      yes    yes      -      -       
+exercise               LOST   yes      LOST   yes      -      -       
+hint                   yes    yes      yes    yes      -      -       
+answer                 yes    yes      yes    yes      -      -       
+solution               yes    yes      yes    yes      -      -       
+examplesolution        yes    yes      yes    yes      -      -       
+example                yes    yes      yes    yes      -      -       
+question               yes    yes      yes    yes      -      -       
+taskstatement          yes    yes      yes    yes      -      -       
+task                   LOST   yes      LOST   yes      -      -       
+tasksolution           yes    yes      yes    yes      -      -       
+exerciseintroduction   yes    yes      yes    yes      -      -       
+exerciseconclusion     yes    yes      yes    yes      -      -       
+proof                  yes    yes      yes    yes      -      -       
+theoremstatement       yes    yes      yes    yes      -      -       
+definitionstatement    yes    yes      yes    yes      -      -       
+remark                 yes    yes      yes    yes      -      -       
+note                   yes    yes      yes    yes      -      -       
+warning                yes    yes      yes    yes      -      -       
+observation            yes    yes      yes    yes      -      -       
+assemblage             LOST   yes      LOST   yes      -      -       
+aside                  LOST   yes      LOST   yes      -      -       
+blockquote             yes    yes      yes    yes      -      -       
+paragraphs             yes    yes      yes    yes      -      -       
+activity               yes    yes      yes    yes      -      -       
+activitystatement      yes    yes      yes    yes      -      -       
+groupintroduction      yes    yes      yes    yes      -      -       
+sectionintroduction    yes    yes      yes    yes      -      -       
+html: 0 messages about it
+latex: 0 messages about it

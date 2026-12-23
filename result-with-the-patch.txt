@@ -1,0 +1,33 @@
+                       HTML            LaTeX           XSL-FO         
+                       bare   p        bare   p        bare   p       
+statement              yes    yes      LOST   yes      LOST   yes     
+exercise               LOST   yes      LOST   yes      LOST   yes     
+hint                   LOST   yes      LOST   yes      LOST   yes     
+answer                 LOST   yes      LOST   yes      LOST   yes     
+solution               LOST   yes      LOST   yes      LOST   yes     
+examplesolution        LOST   yes      LOST   yes      LOST   yes     
+example                LOST   yes      LOST   yes      LOST   yes     
+question               LOST   yes      LOST   yes      LOST   yes     
+taskstatement          yes    yes      LOST   yes      LOST   yes     
+task                   LOST   yes      LOST   yes      LOST   yes     
+tasksolution           LOST   yes      LOST   yes      LOST   yes     
+exerciseintroduction   LOST   yes      yes    yes      LOST   yes     
+exerciseconclusion     LOST   yes      yes    yes      LOST   yes     
+proof                  LOST   yes      LOST   yes      LOST   yes     
+theoremstatement       yes    yes      LOST   yes      LOST   yes     
+definitionstatement    yes    yes      LOST   yes      LOST   yes     
+remark                 LOST   yes      LOST   yes      LOST   yes     
+note                   LOST   yes      LOST   yes      LOST   yes     
+warning                LOST   yes      LOST   yes      LOST   yes     
+observation            LOST   yes      LOST   yes      LOST   yes     
+assemblage             LOST   yes      LOST   yes      LOST   yes     
+aside                  LOST   yes      LOST   yes      LOST   yes     
+blockquote             LOST   yes      LOST   yes      LOST   yes     
+paragraphs             LOST   yes      LOST   yes      LOST   yes     
+activity               LOST   yes      LOST   yes      LOST   yes     
+activitystatement      yes    yes      LOST   yes      LOST   yes     
+groupintroduction      LOST   yes      LOST   yes      LOST   yes     
+sectionintroduction    LOST   yes      LOST   yes      LOST   yes     
+html: 28 messages about it
+latex: 28 messages about it
+fo: 28 messages about it
